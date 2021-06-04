@@ -24,7 +24,7 @@ An unsigned char numeric value that defines the specific device within a device 
 |0	      | Digilent Chip kit Uno32 |
 |0	      | ESP 8266 |
 |0	      | Sparkfun Redboard |
-|0	      | ESP 32 ([see tanakamasayuki / LinxESP32 on github](https://github.com/tanakamasayuki/LinxESP32)|
+|0	      | ESP 32 [(see tanakamasayuki / LinxESP32 on github)](https://github.com/tanakamasayuki/LinxESP32)|
 |1	      | Arduino Mega 2560 |
 |1	      | Digilent Chip kit Uc32 |
 |1	      | BeagleBoneBlack |
