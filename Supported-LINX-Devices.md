@@ -1,8 +1,5 @@
 Information from  https://www.labviewmakerhub.com/doku.php?id=learn:libraries:linx:reference:firmware:devicefamily and the MakerHub/LINX github repository.
 ## DeviceFamily
-
-Information from  https://www.labviewmakerhub.com/doku.php?id=learn:libraries:linx:reference:firmware:devicefamily
-
 An unsigned char numeric value that defines the device family (ex. Arduino, chipKIT, Raspberry Pi, etc).
 
 |DeviceFamily    | Name |
