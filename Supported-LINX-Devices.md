@@ -1,6 +1,7 @@
+Information from  https://www.labviewmakerhub.com/doku.php?id=learn:libraries:linx:reference:firmware:devicefamily and the MakerHub/LINX github repository.
 ## DeviceFamily
 
-Source https://www.labviewmakerhub.com/doku.php?id=learn:libraries:linx:reference:firmware:devicefamily
+Information from  https://www.labviewmakerhub.com/doku.php?id=learn:libraries:linx:reference:firmware:devicefamily
 
 An unsigned char numeric value that defines the device family (ex. Arduino, chipKIT, Raspberry Pi, etc).
 
@@ -22,16 +23,19 @@ An unsigned char numeric value that defines the specific device within a device 
 |DeviceID     | Name |
 | ----------- | ----------- |
 |0	      | Arduino Uno |
+|0	      | Digilent Chip kit Uno32 |
+|0	      | ESP 8266 |
+|0	      | Sparkfun Redboard |
 |1	      | Arduino Mega 2560 |
-|1	      | Chip kit Uc32 |
+|1	      | Digilent Chip kit Uc32 |
 |1	      | BeagleBoneBlack |
 |2	      | Arduino Leonardo |
-|2	      | Chip kit Max32 |
+|2	      | Digilent Chip kit Max32 |
 |2	      | Pjrc Teensy30 |
-|3	      | Chip kit Wf32 |
+|3	      | Digilent Chip kit Wf32 |
 |3	      | Pjrc Teensy31 |
 |3	      | Raspberry Pi 2B |
-|4	      | Chip kit Wifire Wf32 |
+|4	      | Digilent Chip kit Wifire Wf32 |
 |5	      | Arduino Nano 328 |	
 |9	      | Arduino Pro Micro |
 
