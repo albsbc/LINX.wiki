@@ -19,3 +19,18 @@ An unsigned char numeric value that defines the device family (ex. Arduino, chip
 
 ## DeviceID
 An unsigned char numeric value that defines the specific device within a device family defined by DeviceFamily.
+|DeviceID     | Name |
+| ----------- | ----------- |
+|0	      | Arduino Uno |
+|1	      | Arduino Mega 2560 |
+|1	      | Chip kit Uc32 |
+|1	      | BeagleBoneBlack |
+|2	      | Arduino Leonardo |
+|2	      | Chip kit Max32 |
+|2	      | Pjrc Teensy30 |
+|3	      | Chip kit Wf32 |
+|3	      | Pjrc Teensy31 |
+|3	      | Raspberry Pi 2B |
+|4	      | Chip kit Wifire Wf32 |
+|5	      | Arduino Nano 328 |	
+|9	      | Arduino Pro Micro |
