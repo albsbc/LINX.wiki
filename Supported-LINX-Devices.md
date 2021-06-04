@@ -34,3 +34,6 @@ An unsigned char numeric value that defines the specific device within a device 
 |4	      | Chip kit Wifire Wf32 |
 |5	      | Arduino Nano 328 |	
 |9	      | Arduino Pro Micro |
+
+
+_(AndyLB 04/06/2021)_
