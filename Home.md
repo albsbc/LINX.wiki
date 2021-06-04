@@ -13,3 +13,5 @@ A list of [supported LINX-Devices.](https://github.com/albsbc/LINX/wiki/Supporte
 [LINX Firmware Reference](https://www.labviewmakerhub.com/doku.php?id=learn:libraries:linx:reference:firmware:start)
 
 [How LINX Works](https://www.labviewmakerhub.com/doku.php?id=learn:libraries:linx:misc:linx-internals)
+
+[How To Add A Custom Command](https://www.labviewmakerhub.com/doku.php?id=learn:tutorials:libraries:linx:misc:adding_custom_command)
