@@ -5,3 +5,5 @@ Lots of useful LINX info can be found [here](https://www.labviewmakerhub.com/dok
 More specific information can be found [here](https://www.labviewmakerhub.com/doku.php?id=libraries:linx:faq)
 
 The LINX discussion forums can be found [here](https://forums.ni.com/t5/LINX/bd-p/linx-toolkit?profile.language=en).
+
+A list of [supported LINX-Devices](https://github.com/albsbc/LINX/wiki/Supported-LINX-Devices)
