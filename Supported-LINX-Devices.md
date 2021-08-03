@@ -11,7 +11,7 @@ An unsigned char numeric value that defines the device family (ex. Arduino, chip
 |4	| Raspberry Pi |
 |5	| Sparkfun |
 |6	| Texas Instruments |
-|7	| Espressif Systems ESP32 |
+|7	| Espressif Systems |
 |0xFE	| Unknown Device Family |
 |0xFF	| Custom Device Family |
 
