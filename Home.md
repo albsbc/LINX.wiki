@@ -1,12 +1,12 @@
-Welcome to the LINX wiki!
+## Welcome to the LINX wiki!
 
-Lots of useful LINX info can be found [here](https://www.labviewmakerhub.com/doku.php?id=learn:tutorials:libraries:linx:start)
+[LINX tutorials](https://www.labviewmakerhub.com/doku.php?id=learn:tutorials:libraries:linx:start)
 
 [LINX FAQ on LabVIEW Makerhub](https://www.labviewmakerhub.com/doku.php?id=libraries:linx:faq)
 
-The LINX discussion forums can be found [here](https://forums.ni.com/t5/LINX/bd-p/linx-toolkit?profile.language=en).
+[LINX discussion forums](https://forums.ni.com/t5/LINX/bd-p/linx-toolkit?profile.language=en).
 
-A list of [supported LINX-Devices.](https://github.com/albsbc/LINX/wiki/Supported-LINX-Devices)
+[Supported LINX-Devices](https://github.com/albsbc/LINX/wiki/Supported-LINX-Devices)
 
 [LINX VI Reference](https://www.labviewmakerhub.com/doku.php?id=learn:libraries:linx:reference:labview:start)
 
